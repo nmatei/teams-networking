@@ -4,7 +4,13 @@
   "description": "",
   "main": "index.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "clean": "rimraf docs",
+    "clear": "npm run clean && rimraf node_modules",
+    "prebuild": "npm run clean",
+    "build": "webpack --mode production",
+    "start": "webpack serve --open",
+    "demo": "set PORT=8080 && serve docs"
   },
   "repository": {
     "type": "git",
@@ -21,5 +27,14 @@
   "bugs": {
     "url": "https://github.com/nmatei/teams-networking/issues"
   },
-  "homepage": "https://github.com/nmatei/teams-networking#readme"
+  "homepage": "https://github.com/nmatei/teams-networking#readme",
+  "devDependencies": {
+    "css-loader": "^7.1.5",
+    "html-loader": "^5.1.0",
+    "html-webpack-plugin": "^5.6.8",
+    "style-loader": "^4.0.0",
+    "webpack": "^5.113.0",
+    "webpack-cli": "^7.3.3",
+    "webpack-dev-server": "^6.4.0"
+  }
 }
