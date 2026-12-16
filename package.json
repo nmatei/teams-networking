@@ -1,0 +1,25 @@
+{
+  "name": "teams-networking",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/nmatei/teams-networking.git"
+  },
+  "keywords": [
+    "CRUD",
+    "Teams",
+    "Students"
+  ],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/nmatei/teams-networking/issues"
+  },
+  "homepage": "https://github.com/nmatei/teams-networking#readme"
+}
